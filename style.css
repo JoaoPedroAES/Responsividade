@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    background-color: gray;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.cabecalho a{
+    color: white;
+    text-decoration: none;
+}
+
+.conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conteudo img {
+    height: 400px;
+    width: 400px;
+}
+
+.conteudo2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conteudo2 img {
+    height: 300px;
+    width: 300px;
+}
+
+.rodape {
+    text-align: center;
+    height: 40px;
+    background-color: gray;
+    color: white;
+    padding-top: 20px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px){
+    .cabecalho {
+        flex-direction: column;
+        height: 90px;
+        padding-top: 10px;
+        background-color: cornflowerblue;
+        padding-bottom: 10px;
+    }
+    .cabecalho a{
+        color: black;
+    }
+    h2{
+        display: none;
+    }
+}
+
+@media (max-width: 460px){
+     .conteudo {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 20px;
+        padding-top: 50px;
+        padding-bottom: 100px;
+     }
+     .cabecalho{
+        background-color: gray;
+     }
+     .conteudo img{
+        height: 300px;
+        width: 300px;
+     }
+     .conteudo2 {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 50px;
+     }
+}
+
+@media (max-width: 375px){
+    .conteudo {
+        margin-top: 20px;
+        padding-top: 50px;
+        padding-bottom: 100px;
+    }
+
+    .conteudo2 {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 50px;
+     }
+     .cabecalho{
+        background-color: paleturquoise;
+     }
+     .conteudo2 img{
+        height: 300px;
+        width: 300px;
+     }
+     .rodape{
+        background-color: paleturquoise;
+     }
+     .rodape p {
+        color: black;
+     }
+}
+
